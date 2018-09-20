@@ -1,2 +1,2 @@
-[Vim](vim-cheats)
-[tmux](tmux-cheats)
+* [Vim](vim-cheats)
+* [tmux](tmux-cheats)
